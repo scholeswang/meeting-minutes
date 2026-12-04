@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1565C0">
+<meta name="format-detection" content="telephone=no">
+<title>会议纪要｜连州豪爽工厂 × 电商运营团队合作洽谈</title>
+<style>
+  :root{
+    --bg:#f4f6f9;
+    --card:#ffffff;
+    --ink:#17202b;
+    --sub:#4a5563;
+    --muted:#8a94a3;
+    --line:#e6e9ef;
+    --brand:#1565C0;
+    --brand-deep:#0d47a1;
+    --brand-weak:#eaf2fb;
+    --accent-line:#c9dcf3;
+    --radius:16px;
+    --shadow:0 1px 3px rgba(16,24,40,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0f1216;
+      --card:#171b21;
+      --ink:#e9edf2;
+      --sub:#b3bcc8;
+      --muted:#7d8794;
+      --line:#282e37;
+      --brand:#5EA0F0;
+      --brand-deep:#8CBEFF;
+      --brand-weak:#16233a;
+      --accent-line:#2c4670;
+      --shadow:0 1px 3px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:16px;
+    line-height:1.9;
+    letter-spacing:.01em;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:20px 14px calc(40px + env(safe-area-inset-bottom));}
+
+  .hero{
+    background:linear-gradient(135deg,#1565C0 0%,#0d47a1 100%);
+    color:#fff;
+    border-radius:20px;
+    padding:30px 22px 26px;
+    margin-bottom:14px;
+    box-shadow:0 6px 20px rgba(13,71,161,.18);
+  }
+  .hero h1{
+    margin:0 0 12px;
+    font-size:27px;
+    line-height:1.32;
+    font-weight:700;
+    letter-spacing:.04em;
+  }
+  .hero .sub{
+    margin:0;
+    font-size:14.5px;
+    line-height:1.75;
+    color:rgba(255,255,255,.9);
+    letter-spacing:.02em;
+  }
+
+  .sec{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:20px 18px;
+    margin-bottom:12px;
+    box-shadow:var(--shadow);
+  }
+  .sec-title{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    margin:0 0 14px;
+    font-size:19px;
+    line-height:1.5;
+    font-weight:700;
+    color:var(--brand-deep);
+    letter-spacing:.03em;
+  }
+  .sec-title::before{
+    content:"";
+    flex:0 0 auto;
+    width:4px;
+    height:19px;
+    border-radius:2px;
+    background:var(--brand);
+  }
+  h3{
+    margin:20px 0 8px;
+    font-size:16.5px;
+    line-height:1.6;
+    font-weight:700;
+    color:var(--ink);
+    letter-spacing:.02em;
+  }
+  h3:first-child{margin-top:0;}
+  p{margin:0 0 11px;color:var(--sub);}
+  p:last-child{margin-bottom:0;}
+  strong{color:var(--ink);font-weight:600;}
+
+  .point{
+    margin:0 0 9px;
+    padding:2px 0 2px 12px;
+    border-left:3px solid var(--accent-line);
+    color:var(--sub);
+  }
+  .point:last-child{margin-bottom:0;}
+
+  .tbl{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0 2px;}
+  .tbl th{
+    background:var(--brand-weak);
+    color:var(--brand-deep);
+    font-weight:600;
+    text-align:left;
+    padding:10px 12px;
+    border-bottom:1px solid var(--line);
+    white-space:nowrap;
+  }
+  .tbl td{
+    padding:10px 12px;
+    border-bottom:1px solid var(--line);
+    color:var(--sub);
+    vertical-align:top;
+    line-height:1.8;
+  }
+  .tbl tr:last-child td{border-bottom:0;}
+
+  .foot{
+    text-align:center;
+    color:var(--muted);
+    font-size:12.5px;
+    letter-spacing:.08em;
+    padding:10px 0 0;
+  }
+
+  @media (max-width:560px){
+    .wrap{padding:14px 12px calc(32px + env(safe-area-inset-bottom));}
+    .hero{padding:26px 18px 22px;border-radius:16px;}
+    .hero h1{font-size:23px;}
+    .sec{padding:18px 15px;border-radius:14px;}
+    .sec-title{font-size:17.5px;}
+
+    /* 两列：标签 + 内容，改成上下结构 */
+    .kv thead{display:none;}
+    .kv tbody tr{display:block;padding:11px 0;border-bottom:1px solid var(--line);}
+    .kv tbody tr:last-child{border-bottom:0;padding-bottom:0;}
+    .kv td{display:block;border:0;padding:0;}
+    .kv td:first-child{font-size:14.5px;font-weight:600;color:var(--ink);margin-bottom:3px;}
+    .kv td:first-child::before{content:none;}
+    .kv td:last-child{font-size:14.5px;line-height:1.8;}
+
+    /* 三/四列：每条记录一张小卡 */
+    .multi thead{display:none;}
+    .multi tbody tr{
+      display:block;
+      border:1px solid var(--line);
+      border-radius:12px;
+      padding:12px 13px;
+      margin-bottom:10px;
+    }
+    .multi tbody tr:last-child{margin-bottom:0;}
+    .multi td{display:flex;gap:10px;border:0;padding:3px 0;font-size:14px;line-height:1.75;}
+    .multi td::before{
+      content:attr(data-label);
+      flex:0 0 56px;
+      color:var(--muted);
+      font-size:12.5px;
+      font-weight:500;
+      line-height:1.9;
+    }
+    .multi td:first-child{
+      font-weight:700;
+      color:var(--ink);
+      padding-bottom:8px;
+      margin-bottom:4px;
+      border-bottom:1px dashed var(--line);
+    }
+    .multi td:first-child::before{content:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <h1>会议纪要</h1>
+    <p class="sub">连州豪爽工厂 × 电商运营团队合作洽谈　|　2026 年 12 月 4 日</p>
+  </header>
+
+  <section class="sec">
+    <h2 class="sec-title">一、会议基本信息</h2>
+    <table class="tbl kv">
+      <thead><tr><th>项目</th><th>内容</th></tr></thead>
+      <tbody>
+        <tr><td>会议时间</td><td>2026 年 12 月 4 日 10:55 至约 12:35，时长约 1 小时 40 分</td></tr>
+        <tr><td>会议形式</td><td>线下面谈</td></tr>
+        <tr><td>会议主题</td><td>代用茶、大健康食品的电商合作模式、选品路径与双方分工</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-title">二、出席人员</h2>
+    <table class="tbl multi">
+      <thead><tr><th>阵营</th><th>人员</th><th>角色与说明</th></tr></thead>
+      <tbody>
+        <tr><td data-label="阵营">工厂方</td><td data-label="人员">陈总</td><td data-label="角色">总经理，主管生产、产品、研发与产能</td></tr>
+        <tr><td data-label="阵营">工厂方</td><td data-label="人员">鲁小姐</td><td data-label="角色">豪爽广州业务负责人，跟进广州客户</td></tr>
+        <tr><td data-label="阵营">运营方</td><td data-label="人员">韩总</td><td data-label="角色">项目决策、整体规划与资金思路</td></tr>
+        <tr><td data-label="阵营">运营方</td><td data-label="人员">王经理</td><td data-label="角色">项目运营对接</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-title">三、会议背景</h2>
+    <p>运营方已于本周一带运营团队、媒体公司总监及部分投资人（刘会长、江总）到工厂实地考察，对产品评价较高。</p>
+    <p>本次会议在考察基础上，就合作模式、选品流程、双方分工与下一步动作进行对齐，为后续正式方案与投入决策做工作同步和细化。</p>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-title">四、议题与讨论要点</h2>
+
+    <h3>（一）合作定位：错位竞争，不抢现有渠道</h3>
+    <p>运营方要打的是新人群与新的销售方式，具体分为两块。</p>
+    <p>新零售：即时零售加本地商圈，与本地商家合作、由本地达人做点对点配送，而非等消费者上门。</p>
+    <p>新电商：直播带货，加 KOL 与短视频软广植入。</p>
+    <p>传统电商（天猫、淘宝、拼多多）会做，但不作为主攻方向，主要承担承接与补充作用。</p>
+
+    <h3>（二）运营方的两项前置诉求</h3>
+    <table class="tbl multi">
+      <thead><tr><th>序号</th><th>诉求</th><th>用途</th></tr></thead>
+      <tbody>
+        <tr><td data-label="序号">1</td><td data-label="诉求">产品基础信息：品名、规格、成本、现有零售价、建议零售价</td><td data-label="用途">判断价格竞争力，作为市场调研的输入</td></tr>
+        <tr><td data-label="序号">2</td><td data-label="诉求">包装、物流、人员配置、投流方向的方案研究</td><td data-label="用途">决定落地方式与投入结构</td></tr>
+      </tbody>
+    </table>
+
+    <h3>（三）选品与开发流程</h3>
+    <p>经运营方与工厂商议，以及信息同步，给出的标准选品路径分为五步。</p>
+    <p class="point">做市场调研：运营团队可自行通过市场调研，对标竟品等方法，提出运营团队想要做的几个待选产品以及相应的规格、包装等要求。</p>
+    <p class="point">工厂根据运营团队的要求，给出成本估算、建议零售价、优化方向等建议，双方决定主打的几款产品。</p>
+    <p class="point">重做包装与物料：重新设计包装，拍摄视频、图片与产品介绍。</p>
+    <p class="point">小规模试销：先小量投放，测试市场反应与主播带货能力。</p>
+    <p class="point">放大：跑通后加大投流与铺量。</p>
+
+    <h3>（四）工厂能力与产能</h3>
+    <table class="tbl kv">
+      <thead><tr><th>维度</th><th>情况</th></tr></thead>
+      <tbody>
+        <tr><td>行业积累</td><td>二十多年历史，姜茶等品类沉淀较深</td></tr>
+        <tr><td>生产资质</td><td>多条生产线、多项生产许可，剂型覆盖面较广</td></tr>
+        <tr><td>柔性能力</td><td>可从没有到有：客户提想法，工厂负责配方、打样、核价与落地</td></tr>
+        <tr><td>工人规模</td><td>六十多人，二十四小时开工</td></tr>
+        <tr><td>产能</td><td>可做到约一亿元</td></tr>
+        <tr><td>资质背书</td><td>广东省农业龙头企业、清远市重点农业龙头企业；连州菜心地理标志；可承接抖音相关扶持政策</td></tr>
+      </tbody>
+    </table>
+
+    <h3>（五）定价与投流逻辑</h3>
+    <p>大健康食品的定价不完全由市场决定，而由运营、产品效果、人群与包装共同决定。</p>
+    <p>算账模型为：售价减去成本、快递与投流费用，得到利润。在尚未掌握成本之前，初步测算的投流投入产出比约为 1 比 2 至 1 比 2.8。</p>
+    <p>机制设计可以降低成本。例如三盒装与单盒装并行，兼顾快递体积、客单价与直播展示效果。包装体积直接影响快递费与利润，包装设计是利润的关键变量之一。</p>
+    <p>运营方观点是前期不必死抠利润，可先让利把销量与店铺权重打起来，后期再盈利。</p>
+
+    <h3>（六）物流与仓储</h3>
+    <p>目前工厂的电商（淘宝天猫店）的订单，在工厂发货，设有相应的客服以及发货人员。</p>
+    <p>日发一千至两千单时，建议改走云仓，成本更低、稳定性更好。连州本地快递约三元每票起，以小包为主。</p>
+
+    <h3>（七）平台分工与阶段规划</h3>
+    <table class="tbl kv">
+      <thead><tr><th>平台</th><th>定位</th></tr></thead>
+      <tbody>
+        <tr><td>抖音</td><td>主战场，走量，出货量大</td></tr>
+        <tr><td>视频号</td><td>主战场之一</td></tr>
+        <tr><td>小红书</td><td>种草，建立品牌感知</td></tr>
+        <tr><td>天猫、淘宝</td><td>传统电商，承接转化，非主投</td></tr>
+        <tr><td>拼多多</td><td>下沉市场，重实惠、弱品牌</td></tr>
+        <tr><td>1688</td><td>外贸、代工、走量，填补产能</td></tr>
+      </tbody>
+    </table>
+    <p>阶段规划分为三步。</p>
+    <p class="point">第一阶段：抖音做量，快速打开销量。</p>
+    <p class="point">第二阶段：承接转化，做淘宝与视频号，接自来客与品牌自然流量。</p>
+    <p class="point">第三阶段：长期种草，通过短视频与小网红持续做品牌感知，从新品牌成长为有认知度的品牌。</p>
+    <p>投流分为四期，运营方希望一至两个月完成冷启动，三至四个月开始起量，条件具备时可以压缩。</p>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-title">五、会议决议</h2>
+    <p class="point">合作方向成立。双方均有信心，愿意推进。</p>
+    <p class="point">错位竞争。运营方专注新人群、新电商与新零售。</p>
+    <p class="point">以选品为起点。工厂出目录与成本，运营方出市场调研与打法，双方共同定品。</p>
+    <p class="point">先稳后新。先做已验证、高复购的品，再开发新品。</p>
+    <p class="point">工厂柔性配合。可按选定品类核价、打样、做简易包装，不局限于现有产品。</p>
+    <p class="point">建立日常沟通机制。建群、加微信，随时对接。</p>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-title">六、待办事项</h2>
+    <table class="tbl multi">
+      <thead><tr><th>序号</th><th>事项</th><th>责任方</th><th>时间与备注</th></tr></thead>
+      <tbody>
+        <tr><td data-label="序号">1</td><td data-label="事项">出具市场调研报告与选品建议</td><td data-label="责任方">运营方</td><td data-label="备注">运营方先启动，工厂方配合</td></tr>
+        <tr><td data-label="序号">2</td><td data-label="事项">双方头脑风暴，圈定三至四个首批试销品</td><td data-label="责任方">双方</td><td data-label="备注">目录到位后</td></tr>
+        <tr><td data-label="序号">3</td><td data-label="事项">对选定品核价、打样、出简易包装</td><td data-label="责任方">工厂</td><td data-label="备注">定品后</td></tr>
+        <tr><td data-label="序号">4</td><td data-label="事项">细化全年运营方案与资金方案</td><td data-label="责任方">运营方（韩总）</td><td data-label="备注">内部多轮打磨后再对一次</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <p class="foot">会议纪要 · 2026.12.04</p>
+
+</div>
+</body>
+</html>
